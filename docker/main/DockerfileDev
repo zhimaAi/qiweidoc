@@ -1,4 +1,4 @@
-FROM php:8.2.27-cli-bookworm
+FROM php:8.2.35-cli-bookworm
 
 # 安装常用扩展
 RUN apt-get update && apt-get install -y --no-install-recommends \
