@@ -107,7 +107,7 @@ enum EnumMessageType: string
             self::MeetingNotification => fn ($data) => ['raw_content' => $data['info']],
             self::DocMsg => fn ($data) => ['raw_content' => $data['doc']],
             self::Markdown => fn ($data) => ['raw_content' => $data['info']],
-            self::News => fn ($data) => ['raw_content' => $data['news']],
+            self::News => fn ($data) => ['raw_content' => $data['info']],
             self::Calendar => fn ($data) => ['raw_content' => $data['calendar']],
             self::Mixed => fn ($data) => ['raw_content' => $data['mixed']],
             self::MeetingVoiceCall => fn ($data) => ['raw_content' => array_merge($data['meeting_voice_call'], ['voiceid' => $data['voiceid']])],
